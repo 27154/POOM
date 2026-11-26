@@ -1,2 +1,3 @@
 # POOM
-DOOM engine Written in python.
+DOOM game written in python.
+Very simple.
